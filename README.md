@@ -1,0 +1,2 @@
+# Kirtosh
+Kirtosh koskesha bedardnakhor
